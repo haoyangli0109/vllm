@@ -543,6 +543,8 @@ def _rocm_aiter_topk_gating_impl(
     # AITER renormalizes the selected softmax mass inside this launch,
     # preserving vLLM's `renormalize=True` semantics without a second
     # pointwise kernel, and sigmoids the trailing shared-expert columns.
+    # AITER builds without shared-expert support take no num_shared_experts.
+    shared = {"num_shared_experts": num_shared_experts} if num_shared_experts else {}
     topk_gating(
         topk_weights,
         topk_indices,
@@ -551,7 +553,7 @@ def _rocm_aiter_topk_gating_impl(
         need_renorm=renormalize,
         routed_scaling_factor=1.0,
         score_func="softmax",
-        num_shared_experts=num_shared_experts,
+        **shared,
     )
 
 

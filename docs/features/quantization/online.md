@@ -115,6 +115,7 @@ Currently supported combinations are:
 | Serialized compressed-tensors NVFP4 MoE | any online MoE method | Target-specific hardware requirements |
 | Serialized ModelOpt NVFP4 MoE | any online MoE method | Target-specific hardware requirements |
 | Serialized Quark NVFP4 MoE | any online MoE method | Target-specific hardware requirements |
+| NVFP4 MoE experts of a ModelOpt MXFP8 checkpoint (`moe_quant_algo: NVFP4`, e.g. MiniMax-M3.1) | any online MoE method | Target-specific hardware requirements |
 
 For example, serialized ModelOpt MXFP8 linears can be converted to
 per-channel-weight/per-token-activation FP8 at load time:
@@ -138,6 +139,80 @@ vllm serve RedHatAI/Qwen3-30B-A3B-NVFP4 \
     Re-quantization is available for both linear and MoE layers.
 
     Checkpoint-exclusion policy is not enforced by online quantization/re-quantization. Only exclusion through `--quantization-config.targets`/`--quantization-config.ignore` is enforced. 
+
+### MXFP4 with macro block scaling (MoE)
+
+`mxfp4_mbs` is MXFP4 with Macro Block Scaling
+([arXiv:2603.08713](https://arxiv.org/abs/2603.08713)). On top of the 1x32 E8M0
+block scales, every macro block of consecutive K values in a row carries an
+8-bit mantissa factor f = 1 + m/256: the block is multiplied by f before MXFP4
+quantization and the GEMM divides it back out. It is an online MoE format (the
+per-row variants also for linear layers, see below), run by a Triton W4A4 fused
+MoE kernel on gfx950 (MI350/MI355), and is selected through `moe`, `linear` or
+`targets` rather than `--quantization`:
+
+| Format | Macro block | Factors on |
+| ------ | ----------- | ---------- |
+| `mxfp4_mbs` | 128 | activations and weights |
+| `mxfp4_mbs256`, `mxfp4_mbs512`, `mxfp4_mbs1024` | 256 / 512 / 1024 | activations and weights |
+| `mxfp4_mbs_a`, `mxfp4_mbs<block>_a` | 128 / `<block>` | activations only (weights are plain MXFP4) |
+| `mxfp4_mbs_w`, `mxfp4_mbs<block>_w` | 128 / `<block>` | weights only (activations are plain MXFP4) |
+| `mxfp4_mbs_row`, `mxfp4_mbs_row_a`, `mxfp4_mbs_row_w` | the whole row | both sides / activations only / weights only |
+
+- Activations take the static factor from their macro block's absolute maximum.
+  Weights are quantized once at load time and search
+  `VLLM_MXFP4_MBS_WEIGHT_CANDIDATES` factors (default 16) for the smallest
+  squared error; per-row factors search them on the `VLLM_MXFP4_MBS_WEIGHT_GRID`
+  grid (`octave`, the default, or `linear`: f = 1 + j/16).
+- Every macro block costs the GEMM 2 FP32 multiplies per output (1 with
+  one-sided factors), so larger macro blocks and one-sided factors are faster.
+  Per-row factors are constant along K: the main loop is the plain MXFP4 one and
+  only the epilogue applies them.
+- Hidden and intermediate sizes must be multiples of the macro block (and of 128).
+
+For example, requantizing the NVFP4 experts of MiniMax-M3.1 (its dense layers
+stay MXFP8):
+
+```bash
+vllm serve MiniMaxAI/MiniMax-M3.1-Flash --language-model-only \
+  --quantization-config '{"moe": "mxfp4_mbs"}'
+```
+
+The per-row formats also apply to linear layers (`linear` or `targets`): the
+activations are quantized per token with their static factor, the AITER Triton
+MXFP4 GEMM runs on the codes and scales, and both factors are divided out of its
+FP32 output. Input sizes must be multiples of 128. For example, every decoder
+linear layer of a BF16 model in W4A4 (an unquantized checkpoint needs
+`--quantization online`):
+
+```bash
+vllm serve Qwen/Qwen3-8B --quantization online \
+  --quantization-config '{"linear": "mxfp4_mbs_row"}'
+```
+
+#### Activation-aware per-row factors (AMS)
+
+With per-row factors (`mxfp4_mbs_row`), each expert weight row's factor can be
+chosen by the output error it causes on calibration activations,
+`dw(f) H dw(f)^T` with `H = X^T X` over the row's whole input dimension
+(AMS, activation-aware macro-scale selection), instead of the row's own squared
+error. The format and kernels stay the same; only the factors change. A
+calibration run records the experts' inputs on Pile text and saves the factors:
+
+```bash
+python examples/features/quantization/mxfp4_ams_calibrate.py \
+  --model MiniMaxAI/MiniMax-M3.1-Flash --tensor-parallel-size 4 \
+  --language-model-only --out ams_factors
+VLLM_MXFP4_AMS_FACTORS=ams_factors vllm serve MiniMaxAI/MiniMax-M3.1-Flash \
+  --tensor-parallel-size 4 --language-model-only \
+  --quantization-config '{"moe": "mxfp4_mbs_row"}'
+```
+
+The factors are per tensor-parallel rank, so serve with the parallel layout the
+calibration used. Linear layers in `mxfp4_mbs_row` are calibrated the same way
+(each layer accumulates its H during the calibration forward), e.g.
+`--quantization online --moe-format none --linear-format mxfp4_mbs_row` for a
+dense BF16 model, and loaded with `VLLM_MXFP4_AMS_FACTORS` as above.
 
 ### Online quantization on unquantized layers from partially-quantized checkpoints
 

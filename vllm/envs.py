@@ -152,6 +152,11 @@ if TYPE_CHECKING:
     VLLM_ROCM_USE_AITER_FP4BMM: bool = False
     VLLM_ROCM_USE_AITER_UNIFIED_ATTENTION: bool = False
     VLLM_ROCM_USE_AITER_FUSION_SHARED_EXPERTS: bool = False
+    VLLM_MXFP4_MBS_WEIGHT_CANDIDATES: int = 16
+    VLLM_MXFP4_MBS_WEIGHT_GRID: str = "octave"
+    VLLM_MXFP4_AMS_CALIBRATE: bool = False
+    VLLM_MXFP4_AMS_FACTORS: str | None = None
+    VLLM_MXFP4_MBS_UNIT_FACTORS: bool = False
     VLLM_ROCM_AITER_MEGA_MOE_FUSE_SHARED_EXPERTS: bool = False
     VLLM_ROCM_USE_AITER_TRITON_GEMM: bool = True
     VLLM_ROCM_USE_SKINNY_GEMM: bool = True
@@ -1369,6 +1374,32 @@ environment_variables: dict[str, Callable[[], Any]] = {
     "VLLM_ROCM_USE_AITER_FUSION_SHARED_EXPERTS": lambda: (
         os.getenv("VLLM_ROCM_USE_AITER_FUSION_SHARED_EXPERTS", "False").lower()
         in ("true", "1")
+    ),
+    # Factors an MXFP4 macro-block-scaled (`mxfp4_mbs*`) weight tries per macro
+    # block at load time, keeping the one with the smallest squared error:
+    # 1 is the static factor (MBS-S), 16 one octave around it (MBS-D),
+    # 256 every 8-bit mantissa.
+    "VLLM_MXFP4_MBS_WEIGHT_CANDIDATES": lambda: int(
+        os.getenv("VLLM_MXFP4_MBS_WEIGHT_CANDIDATES", "16")
+    ),
+    # Where those candidates lie, for per-row factors (`mxfp4_mbs_row*`):
+    # "octave" (geometric over one octave from the static factor) or "linear"
+    # (f = 1 + j/n, the grid of the AMS paper).
+    "VLLM_MXFP4_MBS_WEIGHT_GRID": env_with_choices(
+        "VLLM_MXFP4_MBS_WEIGHT_GRID", "octave", ["octave", "linear"]
+    ),
+    # AMS (activation-aware macro-scale selection) for `mxfp4_mbs_row*` MoE
+    # weights: CALIBRATE keeps the requantization source and records the expert
+    # inputs for mxfp4_ams.ams_rpc_finalize (eager mode); FACTORS is the
+    # directory of factors it saved, used instead of the weight search.
+    "VLLM_MXFP4_AMS_CALIBRATE": lambda: (
+        os.getenv("VLLM_MXFP4_AMS_CALIBRATE", "0").lower() in ("1", "true")
+    ),
+    "VLLM_MXFP4_AMS_FACTORS": lambda: os.getenv("VLLM_MXFP4_AMS_FACTORS", None),
+    # Diagnostic: `mxfp4_mbs*` MoE layers keep every factor at 1 on both sides,
+    # i.e. plain MXFP4 W4A4 through the same Triton kernel (a matched baseline).
+    "VLLM_MXFP4_MBS_UNIT_FACTORS": lambda: (
+        os.getenv("VLLM_MXFP4_MBS_UNIT_FACTORS", "0").lower() in ("1", "true")
     ),
     # Fuse DeepSeek-V4's shared expert into AITER MegaMoE (requantized to
     # MXFP4). By default is disabled.
