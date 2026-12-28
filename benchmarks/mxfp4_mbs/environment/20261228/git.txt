@@ -1,0 +1,62 @@
+vLLM worktree /home/haoyanli/a121_quark/nho2_mbs_row
+commit 5eb89d0026bba8b5e56aef01f351b61db10a485c
+date 2026-12-07 11:11:28 +0000
+subject [Quantization][ROCm] Per-row MXFP4 MBS / AMS online quantization (Triton)
+branch lhy/mxfp4_mbs_row
+
+## remotes
+lhy	https://github.com/haoyangli0109/vllm.git (fetch)
+lhy	https://github.com/haoyangli0109/vllm.git (push)
+origin	https://github.com/Inferact/nho2.git (fetch)
+origin	https://github.com/Inferact/nho2.git (push)
+
+## remote-tracking branches holding the commit
+  lhy/lhy/mxfp4_mbs_row
+
+## history
+5eb89d0026 [Quantization][ROCm] Per-row MXFP4 MBS / AMS online quantization (Triton)
+93567eb0de a4w4: docker.sh keeps a named container up (sleep infinity, errors out if it exists) and execs start_server.sh in it; default port 28870
+b52beac06f a4w4: docker.sh <host ckpt dir> mounts it at /model, sets MODEL=/model and runs start_server.sh, which takes MODEL or an argument
+0edfbb4b1b a4w4: docker.sh <host dir> opens the container (repo at /nho2, dir at /model); start_server.sh <ckpt> builds once and serves
+91056d7a07 a4w4_reproduce: merge zty/nho2-rocm-nvfp4 9bd8c84ea8 (the evaluated code) under the a4w4 scripts
+
+## uncommitted changes (diff in worktree.diff)
+
+## compiled extensions imported from the worktree
+-rwxr-xr-x 1 root root   901216 2026-11-30 14:36:14.643383521 +0000 vllm/_C.abi3.so
+-rwxr-xr-x 1 root root 25689072 2026-11-30 14:36:14.915383697 +0000 vllm/_C_stable_libtorch.abi3.so
+-rwxr-xr-x 1 root root 19095672 2026-11-30 14:36:15.103383819 +0000 vllm/_moe_C_stable_libtorch.abi3.so
+-rwxr-xr-x 1 root root 62265584 2026-11-30 14:36:15.927384351 +0000 vllm/_rocm_C.abi3.so
+lrwxrwxrwx 1 root root       85 2026-11-03 10:40:52.439122954 +0000 vllm/_rust_tool_parser.abi3.so -> /home/haoyanli/a121/vllm_wheel_backup/rust_tool_parser/vllm/_rust_tool_parser.abi3.so
+-rwxr-xr-x 1 root root    32640 2026-11-30 14:36:15.935384355 +0000 vllm/cumem_allocator.abi3.so
+-rwxr-xr-x 1 root root    27544 2026-11-30 14:36:15.947384364 +0000 vllm/fs_io_C.abi3.so
+-rwxr-xr-x 1 root root    16760 2026-11-30 14:36:15.943384361 +0000 vllm/spinloop.abi3.so
+e1c2ab72dc8981ee2ba4aa85b374a34aa4b73e2d1d6652dc39ceb8705f83eff0  vllm/_C.abi3.so
+72930c32463b8bb2db1a5a55c64ff5c9e6938ca4099f21013ed02fa7efaaf13a  vllm/_C_stable_libtorch.abi3.so
+13db54953279ae8bcf848b9b9f03f4dcf09bbc781c2a0a96a2f118cd941e9c16  vllm/_moe_C_stable_libtorch.abi3.so
+a8d62481cb43c650228e9106943163559fda5cf42ed33996b5bbf60fbce449ae  vllm/_rocm_C.abi3.so
+8775b0ed7fb8e4d6a2766790dd4ad5f46a62eb1b39f1dbe6de25861325211009  vllm/_rust_tool_parser.abi3.so
+ca8dad43548e579c677e6ae32a28175d1096c91b137f1d62f461b7c3d4db6dc4  vllm/cumem_allocator.abi3.so
+412d95ff1b6065ad12c658a271a0d560fdb4af224fc14122864bc8b09099197d  vllm/fs_io_C.abi3.so
+b3670ccc2bed1ab4058ce3e3a2ff433450aa36975739859a729b70293947e4ba  vllm/spinloop.abi3.so
+
+## their CMake build settings (/home/haoyanli/a121_quark/nho2_mbs_row/build/rocm)
+CMAKE_BUILD_TYPE:STRING=Release
+CMAKE_CXX_COMPILER:FILEPATH=/usr/bin/c++
+CMAKE_HIP_FLAGS_RELEASE:STRING=-O3 -DNDEBUG
+CMAKE_HIP_PLATFORM:STRING=amd
+GPU_TARGETS:STRING=gfx950;gfx950;gfx950;gfx950;gfx950;gfx950;gfx950;gfx950
+ROCM_PATH:PATH=/opt/rocm
+Torch_DIR:PATH=/usr/local/lib/python3.12/dist-packages/torch/share/cmake/Torch
+VLLM_PYTHON_EXECUTABLE:UNINITIALIZED=/usr/bin/python3
+VLLM_TARGET_DEVICE:STRING=rocm
+CMAKE_GENERATOR:INTERNAL=Ninja
+set(CMAKE_HIP_COMPILER "/opt/rocm/lib/llvm/bin/clang++")
+set(CMAKE_HIP_COMPILER_ID "Clang")
+set(CMAKE_HIP_COMPILER_VERSION "22.0.0")
+
+## vllm/_version.py
+__version__: str
+__commit_id__: str | None
+__version__ = version = '0.32.0rc1.dev362+gcf4af1100'
+__commit_id__ = commit_id = None

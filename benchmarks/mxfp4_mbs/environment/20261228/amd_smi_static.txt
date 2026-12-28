@@ -1,0 +1,2039 @@
+GPU: 0
+    ASIC:
+        MARKET_NAME: AMD Instinct MI350 OAM
+        VENDOR_ID: 0x1002
+        VENDOR_NAME: Advanced Micro Devices Inc. [AMD/ATI]
+        SUBVENDOR_ID: 0x1002
+        DEVICE_ID: 0x75a0
+        SUBSYSTEM_ID: 0x75a0
+        REV_ID: 0x00
+        ASIC_SERIAL: <masked>
+        OAM_ID: 0
+        NUM_COMPUTE_UNITS: 256
+        TARGET_GRAPHICS_VERSION: gfx950
+    BUS:
+        BDF: 0000:06:00.0
+        MAX_PCIE_WIDTH: 16
+        MAX_PCIE_SPEED: 32 GT/s
+        PCIE_LEVELS: N/A
+        PCIE_INTERFACE_VERSION: Gen 5
+        SLOT_TYPE: OAM
+    IFWI:
+        NAME: AMD MI350X
+        BUILD_DATE: 2025/10/23 15:17
+        PART_NUMBER: 113-M350-01-1K1-010C
+        VERSION: 00167318
+    LIMIT:
+        PPT0:
+            MAX_POWER_LIMIT: 1000 W
+            MIN_POWER_LIMIT: 0 W
+            SOCKET_POWER_LIMIT: 1000 W
+        PPT1:
+            MAX_POWER_LIMIT: N/A
+            MIN_POWER_LIMIT: N/A
+            SOCKET_POWER_LIMIT: N/A
+        SLOWDOWN_EDGE_TEMPERATURE: N/A
+        SLOWDOWN_HOTSPOT_TEMPERATURE: 100 °C
+        SLOWDOWN_VRAM_TEMPERATURE: 115 °C
+        SHUTDOWN_EDGE_TEMPERATURE: N/A
+        SHUTDOWN_HOTSPOT_TEMPERATURE: 110 °C
+        SHUTDOWN_VRAM_TEMPERATURE: 125 °C
+        PTL_STATE: N/A
+        PTL_FORMAT: N/A
+    DRIVER:
+        NAME: amdgpu
+        VERSION: 6.16.13
+    BOARD:
+        MODEL_NUMBER: 102-G36210-0C
+        PRODUCT_SERIAL: <masked>
+        FRU_ID: 113-AMDG362100C01-100-300000082
+        PRODUCT_NAME: AMD Instinct MI350 OAM
+        MANUFACTURER_NAME: AMD
+    RAS:
+        EEPROM_VERSION: 0x30000
+        BAD_PAGE_THRESHOLD: N/A
+        BAD_PAGE_THRESHOLD_EXCEEDED: N/A
+        PARITY_SCHEMA: DISABLED
+        SINGLE_BIT_SCHEMA: DISABLED
+        DOUBLE_BIT_SCHEMA: DISABLED
+        POISON_SCHEMA: ENABLED
+        ECC_BLOCK_STATE:
+            UMC: ENABLED
+            SDMA: ENABLED
+            GFX: ENABLED
+            MMHUB: ENABLED
+            ATHUB: ENABLED
+            PCIE_BIF: ENABLED
+            HDP: ENABLED
+            XGMI_WAFL: ENABLED
+            DF: ENABLED
+            SMN: ENABLED
+            SEM: DISABLED
+            MP0: ENABLED
+            MP1: ENABLED
+            FUSE: DISABLED
+            MCA: ENABLED
+            VCN: ENABLED
+            JPEG: ENABLED
+            IH: ENABLED
+            MPIO: ENABLED
+    SOC_PSTATE: N/A
+    XGMI_PLPD: N/A
+    PROCESS_ISOLATION: Disabled
+    NUMA:
+        NODE: 0
+        AFFINITY: 0
+        CPU_AFFINITY:
+            CPU_LIST_0:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 0-63
+            CPU_LIST_1:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 64-127
+            CPU_LIST_2:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 128-191
+            CPU_LIST_3:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_4:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_5:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_6:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 384-447
+            CPU_LIST_7:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 448-511
+            CPU_LIST_8:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 512-575
+            CPU_LIST_9:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_10:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_11:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+        SOCKET_AFFINITY:
+            CPU_LIST_0:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 0-63
+            CPU_LIST_1:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 64-127
+            CPU_LIST_2:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 128-191
+            CPU_LIST_3:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_4:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_5:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_6:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 384-447
+            CPU_LIST_7:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 448-511
+            CPU_LIST_8:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 512-575
+            CPU_LIST_9:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_10:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_11:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+    VRAM:
+        TYPE: HBM3E
+        VENDOR: SAMSUNG
+        SIZE: 258032 MB
+        BIT_WIDTH: 8192
+        MAX_BANDWIDTH: 6810 GB/s
+    CACHE_INFO:
+        CACHE_0:
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 32 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 1
+            NUM_CACHE_INSTANCE: 256
+        CACHE_1:
+            CACHE_PROPERTIES: INST_CACHE, SIMD_CACHE
+            CACHE_SIZE: 64 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 2
+            NUM_CACHE_INSTANCE: 112
+        CACHE_2:
+            CACHE_PROPERTIES: INST_CACHE, SIMD_CACHE
+            CACHE_SIZE: 64 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 1
+            NUM_CACHE_INSTANCE: 32
+        CACHE_3:
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 16 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 2
+            NUM_CACHE_INSTANCE: 112
+        CACHE_4:
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 16 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 1
+            NUM_CACHE_INSTANCE: 32
+        CACHE_5:
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 4096 KB
+            CACHE_LEVEL: 2
+            MAX_NUM_CU_SHARED: 256
+            NUM_CACHE_INSTANCE: 1
+        CACHE_6:
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 229376 KB
+            CACHE_LEVEL: 3
+            MAX_NUM_CU_SHARED: 256
+            NUM_CACHE_INSTANCE: 1
+    CLOCK:
+        SYS:
+            CURRENT_LEVEL: 1
+            CURRENT_FREQUENCY: 145MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 500 MHz
+                LEVEL 1: 145 MHz
+                LEVEL 2: 2200 MHz
+        MEM:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 1900MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 1900 MHz
+        DF:
+            CURRENT_LEVEL: 1
+            CURRENT_FREQUENCY: 1500MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 1250 MHz
+                LEVEL 1: 1500 MHz
+        SOC:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 40MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 40 MHz
+                LEVEL 1: 1200 MHz
+        DCEF: N/A
+        VCLK0:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 59MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 59 MHz
+        VCLK1:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 59MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 59 MHz
+        DCLK0:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 48MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 48 MHz
+        DCLK1:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 48MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 48 MHz
+
+GPU: 1
+    ASIC:
+        MARKET_NAME: AMD Instinct MI350 OAM
+        VENDOR_ID: 0x1002
+        VENDOR_NAME: Advanced Micro Devices Inc. [AMD/ATI]
+        SUBVENDOR_ID: 0x1002
+        DEVICE_ID: 0x75a0
+        SUBSYSTEM_ID: 0x75a0
+        REV_ID: 0x00
+        ASIC_SERIAL: <masked>
+        OAM_ID: 2
+        NUM_COMPUTE_UNITS: 256
+        TARGET_GRAPHICS_VERSION: gfx950
+    BUS:
+        BDF: 0000:16:00.0
+        MAX_PCIE_WIDTH: 16
+        MAX_PCIE_SPEED: 32 GT/s
+        PCIE_LEVELS: N/A
+        PCIE_INTERFACE_VERSION: Gen 5
+        SLOT_TYPE: OAM
+    IFWI:
+        NAME: AMD MI350X
+        BUILD_DATE: 2025/10/23 15:17
+        PART_NUMBER: 113-M350-01-1K1-010C
+        VERSION: 00167318
+    LIMIT:
+        PPT0:
+            MAX_POWER_LIMIT: 1000 W
+            MIN_POWER_LIMIT: 0 W
+            SOCKET_POWER_LIMIT: 1000 W
+        PPT1:
+            MAX_POWER_LIMIT: N/A
+            MIN_POWER_LIMIT: N/A
+            SOCKET_POWER_LIMIT: N/A
+        SLOWDOWN_EDGE_TEMPERATURE: N/A
+        SLOWDOWN_HOTSPOT_TEMPERATURE: 100 °C
+        SLOWDOWN_VRAM_TEMPERATURE: 115 °C
+        SHUTDOWN_EDGE_TEMPERATURE: N/A
+        SHUTDOWN_HOTSPOT_TEMPERATURE: 110 °C
+        SHUTDOWN_VRAM_TEMPERATURE: 125 °C
+        PTL_STATE: N/A
+        PTL_FORMAT: N/A
+    DRIVER:
+        NAME: amdgpu
+        VERSION: 6.16.13
+    BOARD:
+        MODEL_NUMBER: 102-G36210-0C
+        PRODUCT_SERIAL: <masked>
+        FRU_ID: 113-AMDG362100C01-100-300000082
+        PRODUCT_NAME: AMD Instinct MI350 OAM
+        MANUFACTURER_NAME: AMD
+    RAS:
+        EEPROM_VERSION: 0x30000
+        BAD_PAGE_THRESHOLD: N/A
+        BAD_PAGE_THRESHOLD_EXCEEDED: N/A
+        PARITY_SCHEMA: DISABLED
+        SINGLE_BIT_SCHEMA: DISABLED
+        DOUBLE_BIT_SCHEMA: DISABLED
+        POISON_SCHEMA: ENABLED
+        ECC_BLOCK_STATE:
+            UMC: ENABLED
+            SDMA: ENABLED
+            GFX: ENABLED
+            MMHUB: ENABLED
+            ATHUB: ENABLED
+            PCIE_BIF: ENABLED
+            HDP: ENABLED
+            XGMI_WAFL: ENABLED
+            DF: ENABLED
+            SMN: ENABLED
+            SEM: DISABLED
+            MP0: ENABLED
+            MP1: ENABLED
+            FUSE: DISABLED
+            MCA: ENABLED
+            VCN: ENABLED
+            JPEG: ENABLED
+            IH: ENABLED
+            MPIO: ENABLED
+    SOC_PSTATE: N/A
+    XGMI_PLPD: N/A
+    PROCESS_ISOLATION: Disabled
+    NUMA:
+        NODE: 0
+        AFFINITY: 0
+        CPU_AFFINITY:
+            CPU_LIST_0:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 0-63
+            CPU_LIST_1:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 64-127
+            CPU_LIST_2:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 128-191
+            CPU_LIST_3:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_4:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_5:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_6:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 384-447
+            CPU_LIST_7:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 448-511
+            CPU_LIST_8:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 512-575
+            CPU_LIST_9:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_10:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_11:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+        SOCKET_AFFINITY:
+            CPU_LIST_0:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 0-63
+            CPU_LIST_1:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 64-127
+            CPU_LIST_2:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 128-191
+            CPU_LIST_3:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_4:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_5:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_6:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 384-447
+            CPU_LIST_7:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 448-511
+            CPU_LIST_8:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 512-575
+            CPU_LIST_9:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_10:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_11:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+    VRAM:
+        TYPE: HBM3E
+        VENDOR: SAMSUNG
+        SIZE: 258032 MB
+        BIT_WIDTH: 8192
+        MAX_BANDWIDTH: 6810 GB/s
+    CACHE_INFO:
+        CACHE_0:
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 32 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 1
+            NUM_CACHE_INSTANCE: 256
+        CACHE_1:
+            CACHE_PROPERTIES: INST_CACHE, SIMD_CACHE
+            CACHE_SIZE: 64 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 2
+            NUM_CACHE_INSTANCE: 112
+        CACHE_2:
+            CACHE_PROPERTIES: INST_CACHE, SIMD_CACHE
+            CACHE_SIZE: 64 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 1
+            NUM_CACHE_INSTANCE: 32
+        CACHE_3:
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 16 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 2
+            NUM_CACHE_INSTANCE: 112
+        CACHE_4:
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 16 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 1
+            NUM_CACHE_INSTANCE: 32
+        CACHE_5:
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 4096 KB
+            CACHE_LEVEL: 2
+            MAX_NUM_CU_SHARED: 256
+            NUM_CACHE_INSTANCE: 1
+        CACHE_6:
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 229376 KB
+            CACHE_LEVEL: 3
+            MAX_NUM_CU_SHARED: 256
+            NUM_CACHE_INSTANCE: 1
+    CLOCK:
+        SYS:
+            CURRENT_LEVEL: 1
+            CURRENT_FREQUENCY: 144MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 500 MHz
+                LEVEL 1: 144 MHz
+                LEVEL 2: 2200 MHz
+        MEM:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 1900MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 1900 MHz
+        DF:
+            CURRENT_LEVEL: 1
+            CURRENT_FREQUENCY: 1500MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 1250 MHz
+                LEVEL 1: 1500 MHz
+        SOC:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 40MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 40 MHz
+                LEVEL 1: 1200 MHz
+        DCEF: N/A
+        VCLK0:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 59MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 59 MHz
+        VCLK1:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 59MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 59 MHz
+        DCLK0:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 48MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 48 MHz
+        DCLK1:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 48MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 48 MHz
+
+GPU: 2
+    ASIC:
+        MARKET_NAME: AMD Instinct MI350 OAM
+        VENDOR_ID: 0x1002
+        VENDOR_NAME: Advanced Micro Devices Inc. [AMD/ATI]
+        SUBVENDOR_ID: 0x1002
+        DEVICE_ID: 0x75a0
+        SUBSYSTEM_ID: 0x75a0
+        REV_ID: 0x00
+        ASIC_SERIAL: <masked>
+        OAM_ID: 3
+        NUM_COMPUTE_UNITS: 256
+        TARGET_GRAPHICS_VERSION: gfx950
+    BUS:
+        BDF: 0000:66:00.0
+        MAX_PCIE_WIDTH: 16
+        MAX_PCIE_SPEED: 32 GT/s
+        PCIE_LEVELS: N/A
+        PCIE_INTERFACE_VERSION: Gen 5
+        SLOT_TYPE: OAM
+    IFWI:
+        NAME: AMD MI350X
+        BUILD_DATE: 2025/10/23 15:17
+        PART_NUMBER: 113-M350-01-1K1-010C
+        VERSION: 00167318
+    LIMIT:
+        PPT0:
+            MAX_POWER_LIMIT: 1000 W
+            MIN_POWER_LIMIT: 0 W
+            SOCKET_POWER_LIMIT: 1000 W
+        PPT1:
+            MAX_POWER_LIMIT: N/A
+            MIN_POWER_LIMIT: N/A
+            SOCKET_POWER_LIMIT: N/A
+        SLOWDOWN_EDGE_TEMPERATURE: N/A
+        SLOWDOWN_HOTSPOT_TEMPERATURE: 100 °C
+        SLOWDOWN_VRAM_TEMPERATURE: 115 °C
+        SHUTDOWN_EDGE_TEMPERATURE: N/A
+        SHUTDOWN_HOTSPOT_TEMPERATURE: 110 °C
+        SHUTDOWN_VRAM_TEMPERATURE: 125 °C
+        PTL_STATE: N/A
+        PTL_FORMAT: N/A
+    DRIVER:
+        NAME: amdgpu
+        VERSION: 6.16.13
+    BOARD:
+        MODEL_NUMBER: 102-G36210-0C
+        PRODUCT_SERIAL: <masked>
+        FRU_ID: 113-AMDG362100C01-100-300000082
+        PRODUCT_NAME: AMD Instinct MI350 OAM
+        MANUFACTURER_NAME: AMD
+    RAS:
+        EEPROM_VERSION: 0x30000
+        BAD_PAGE_THRESHOLD: N/A
+        BAD_PAGE_THRESHOLD_EXCEEDED: N/A
+        PARITY_SCHEMA: DISABLED
+        SINGLE_BIT_SCHEMA: DISABLED
+        DOUBLE_BIT_SCHEMA: DISABLED
+        POISON_SCHEMA: ENABLED
+        ECC_BLOCK_STATE:
+            UMC: ENABLED
+            SDMA: ENABLED
+            GFX: ENABLED
+            MMHUB: ENABLED
+            ATHUB: ENABLED
+            PCIE_BIF: ENABLED
+            HDP: ENABLED
+            XGMI_WAFL: ENABLED
+            DF: ENABLED
+            SMN: ENABLED
+            SEM: DISABLED
+            MP0: ENABLED
+            MP1: ENABLED
+            FUSE: DISABLED
+            MCA: ENABLED
+            VCN: ENABLED
+            JPEG: ENABLED
+            IH: ENABLED
+            MPIO: ENABLED
+    SOC_PSTATE: N/A
+    XGMI_PLPD: N/A
+    PROCESS_ISOLATION: Disabled
+    NUMA:
+        NODE: 0
+        AFFINITY: 0
+        CPU_AFFINITY:
+            CPU_LIST_0:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 0-63
+            CPU_LIST_1:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 64-127
+            CPU_LIST_2:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 128-191
+            CPU_LIST_3:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_4:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_5:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_6:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 384-447
+            CPU_LIST_7:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 448-511
+            CPU_LIST_8:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 512-575
+            CPU_LIST_9:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_10:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_11:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+        SOCKET_AFFINITY:
+            CPU_LIST_0:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 0-63
+            CPU_LIST_1:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 64-127
+            CPU_LIST_2:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 128-191
+            CPU_LIST_3:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_4:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_5:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_6:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 384-447
+            CPU_LIST_7:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 448-511
+            CPU_LIST_8:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 512-575
+            CPU_LIST_9:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_10:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_11:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+    VRAM:
+        TYPE: HBM3E
+        VENDOR: SAMSUNG
+        SIZE: 258032 MB
+        BIT_WIDTH: 8192
+        MAX_BANDWIDTH: 6810 GB/s
+    CACHE_INFO:
+        CACHE_0:
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 32 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 1
+            NUM_CACHE_INSTANCE: 256
+        CACHE_1:
+            CACHE_PROPERTIES: INST_CACHE, SIMD_CACHE
+            CACHE_SIZE: 64 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 2
+            NUM_CACHE_INSTANCE: 110
+        CACHE_2:
+            CACHE_PROPERTIES: INST_CACHE, SIMD_CACHE
+            CACHE_SIZE: 64 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 1
+            NUM_CACHE_INSTANCE: 36
+        CACHE_3:
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 16 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 2
+            NUM_CACHE_INSTANCE: 110
+        CACHE_4:
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 16 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 1
+            NUM_CACHE_INSTANCE: 36
+        CACHE_5:
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 4096 KB
+            CACHE_LEVEL: 2
+            MAX_NUM_CU_SHARED: 256
+            NUM_CACHE_INSTANCE: 1
+        CACHE_6:
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 229376 KB
+            CACHE_LEVEL: 3
+            MAX_NUM_CU_SHARED: 256
+            NUM_CACHE_INSTANCE: 1
+    CLOCK:
+        SYS:
+            CURRENT_LEVEL: 1
+            CURRENT_FREQUENCY: 145MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 500 MHz
+                LEVEL 1: 145 MHz
+                LEVEL 2: 2200 MHz
+        MEM:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 1900MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 1900 MHz
+        DF:
+            CURRENT_LEVEL: 1
+            CURRENT_FREQUENCY: 1500MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 1250 MHz
+                LEVEL 1: 1500 MHz
+        SOC:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 40MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 40 MHz
+                LEVEL 1: 1200 MHz
+        DCEF: N/A
+        VCLK0:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 59MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 59 MHz
+        VCLK1:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 59MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 59 MHz
+        DCLK0:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 48MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 48 MHz
+        DCLK1:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 48MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 48 MHz
+
+GPU: 3
+    ASIC:
+        MARKET_NAME: AMD Instinct MI350 OAM
+        VENDOR_ID: 0x1002
+        VENDOR_NAME: Advanced Micro Devices Inc. [AMD/ATI]
+        SUBVENDOR_ID: 0x1002
+        DEVICE_ID: 0x75a0
+        SUBSYSTEM_ID: 0x75a0
+        REV_ID: 0x00
+        ASIC_SERIAL: <masked>
+        OAM_ID: 1
+        NUM_COMPUTE_UNITS: 256
+        TARGET_GRAPHICS_VERSION: gfx950
+    BUS:
+        BDF: 0000:76:00.0
+        MAX_PCIE_WIDTH: 16
+        MAX_PCIE_SPEED: 32 GT/s
+        PCIE_LEVELS: N/A
+        PCIE_INTERFACE_VERSION: Gen 5
+        SLOT_TYPE: OAM
+    IFWI:
+        NAME: AMD MI350X
+        BUILD_DATE: 2025/10/23 15:17
+        PART_NUMBER: 113-M350-01-1K1-010C
+        VERSION: 00167318
+    LIMIT:
+        PPT0:
+            MAX_POWER_LIMIT: 1000 W
+            MIN_POWER_LIMIT: 0 W
+            SOCKET_POWER_LIMIT: 1000 W
+        PPT1:
+            MAX_POWER_LIMIT: N/A
+            MIN_POWER_LIMIT: N/A
+            SOCKET_POWER_LIMIT: N/A
+        SLOWDOWN_EDGE_TEMPERATURE: N/A
+        SLOWDOWN_HOTSPOT_TEMPERATURE: 100 °C
+        SLOWDOWN_VRAM_TEMPERATURE: 115 °C
+        SHUTDOWN_EDGE_TEMPERATURE: N/A
+        SHUTDOWN_HOTSPOT_TEMPERATURE: 110 °C
+        SHUTDOWN_VRAM_TEMPERATURE: 125 °C
+        PTL_STATE: N/A
+        PTL_FORMAT: N/A
+    DRIVER:
+        NAME: amdgpu
+        VERSION: 6.16.13
+    BOARD:
+        MODEL_NUMBER: 102-G36210-0C
+        PRODUCT_SERIAL: <masked>
+        FRU_ID: 113-AMDG362100C01-100-300000082
+        PRODUCT_NAME: AMD Instinct MI350 OAM
+        MANUFACTURER_NAME: AMD
+    RAS:
+        EEPROM_VERSION: 0x30000
+        BAD_PAGE_THRESHOLD: N/A
+        BAD_PAGE_THRESHOLD_EXCEEDED: N/A
+        PARITY_SCHEMA: DISABLED
+        SINGLE_BIT_SCHEMA: DISABLED
+        DOUBLE_BIT_SCHEMA: DISABLED
+        POISON_SCHEMA: ENABLED
+        ECC_BLOCK_STATE:
+            UMC: ENABLED
+            SDMA: ENABLED
+            GFX: ENABLED
+            MMHUB: ENABLED
+            ATHUB: ENABLED
+            PCIE_BIF: ENABLED
+            HDP: ENABLED
+            XGMI_WAFL: ENABLED
+            DF: ENABLED
+            SMN: ENABLED
+            SEM: DISABLED
+            MP0: ENABLED
+            MP1: ENABLED
+            FUSE: DISABLED
+            MCA: ENABLED
+            VCN: ENABLED
+            JPEG: ENABLED
+            IH: ENABLED
+            MPIO: ENABLED
+    SOC_PSTATE: N/A
+    XGMI_PLPD: N/A
+    PROCESS_ISOLATION: Disabled
+    NUMA:
+        NODE: 0
+        AFFINITY: 0
+        CPU_AFFINITY:
+            CPU_LIST_0:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 0-63
+            CPU_LIST_1:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 64-127
+            CPU_LIST_2:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 128-191
+            CPU_LIST_3:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_4:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_5:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_6:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 384-447
+            CPU_LIST_7:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 448-511
+            CPU_LIST_8:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 512-575
+            CPU_LIST_9:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_10:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_11:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+        SOCKET_AFFINITY:
+            CPU_LIST_0:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 0-63
+            CPU_LIST_1:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 64-127
+            CPU_LIST_2:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 128-191
+            CPU_LIST_3:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_4:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_5:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_6:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 384-447
+            CPU_LIST_7:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 448-511
+            CPU_LIST_8:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 512-575
+            CPU_LIST_9:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_10:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_11:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+    VRAM:
+        TYPE: HBM3E
+        VENDOR: SAMSUNG
+        SIZE: 258032 MB
+        BIT_WIDTH: 8192
+        MAX_BANDWIDTH: 6810 GB/s
+    CACHE_INFO:
+        CACHE_0:
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 32 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 1
+            NUM_CACHE_INSTANCE: 256
+        CACHE_1:
+            CACHE_PROPERTIES: INST_CACHE, SIMD_CACHE
+            CACHE_SIZE: 64 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 2
+            NUM_CACHE_INSTANCE: 112
+        CACHE_2:
+            CACHE_PROPERTIES: INST_CACHE, SIMD_CACHE
+            CACHE_SIZE: 64 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 1
+            NUM_CACHE_INSTANCE: 32
+        CACHE_3:
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 16 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 2
+            NUM_CACHE_INSTANCE: 112
+        CACHE_4:
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 16 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 1
+            NUM_CACHE_INSTANCE: 32
+        CACHE_5:
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 4096 KB
+            CACHE_LEVEL: 2
+            MAX_NUM_CU_SHARED: 256
+            NUM_CACHE_INSTANCE: 1
+        CACHE_6:
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 229376 KB
+            CACHE_LEVEL: 3
+            MAX_NUM_CU_SHARED: 256
+            NUM_CACHE_INSTANCE: 1
+    CLOCK:
+        SYS:
+            CURRENT_LEVEL: 1
+            CURRENT_FREQUENCY: 2200MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 500 MHz
+                LEVEL 1: 2200 MHz
+        MEM:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 1900MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 1900 MHz
+        DF:
+            CURRENT_LEVEL: 1
+            CURRENT_FREQUENCY: 1500MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 1250 MHz
+                LEVEL 1: 1500 MHz
+        SOC:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 40MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 40 MHz
+                LEVEL 1: 1200 MHz
+        DCEF: N/A
+        VCLK0:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 59MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 59 MHz
+        VCLK1:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 59MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 59 MHz
+        DCLK0:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 48MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 48 MHz
+        DCLK1:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 48MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 48 MHz
+
+GPU: 4
+    ASIC:
+        MARKET_NAME: AMD Instinct MI350 OAM
+        VENDOR_ID: 0x1002
+        VENDOR_NAME: Advanced Micro Devices Inc. [AMD/ATI]
+        SUBVENDOR_ID: 0x1002
+        DEVICE_ID: 0x75a0
+        SUBSYSTEM_ID: 0x75a0
+        REV_ID: 0x00
+        ASIC_SERIAL: <masked>
+        OAM_ID: 6
+        NUM_COMPUTE_UNITS: 256
+        TARGET_GRAPHICS_VERSION: gfx950
+    BUS:
+        BDF: 0000:86:00.0
+        MAX_PCIE_WIDTH: 16
+        MAX_PCIE_SPEED: 32 GT/s
+        PCIE_LEVELS: N/A
+        PCIE_INTERFACE_VERSION: Gen 5
+        SLOT_TYPE: OAM
+    IFWI:
+        NAME: AMD MI350X
+        BUILD_DATE: 2025/10/23 15:17
+        PART_NUMBER: 113-M350-01-1K1-010C
+        VERSION: 00167318
+    LIMIT:
+        PPT0:
+            MAX_POWER_LIMIT: 1000 W
+            MIN_POWER_LIMIT: 0 W
+            SOCKET_POWER_LIMIT: 1000 W
+        PPT1:
+            MAX_POWER_LIMIT: N/A
+            MIN_POWER_LIMIT: N/A
+            SOCKET_POWER_LIMIT: N/A
+        SLOWDOWN_EDGE_TEMPERATURE: N/A
+        SLOWDOWN_HOTSPOT_TEMPERATURE: 100 °C
+        SLOWDOWN_VRAM_TEMPERATURE: 115 °C
+        SHUTDOWN_EDGE_TEMPERATURE: N/A
+        SHUTDOWN_HOTSPOT_TEMPERATURE: 110 °C
+        SHUTDOWN_VRAM_TEMPERATURE: 125 °C
+        PTL_STATE: N/A
+        PTL_FORMAT: N/A
+    DRIVER:
+        NAME: amdgpu
+        VERSION: 6.16.13
+    BOARD:
+        MODEL_NUMBER: 102-G36210-0C
+        PRODUCT_SERIAL: <masked>
+        FRU_ID: 113-AMDG362100C01-100-300000082
+        PRODUCT_NAME: AMD Instinct MI350 OAM
+        MANUFACTURER_NAME: AMD
+    RAS:
+        EEPROM_VERSION: 0x30000
+        BAD_PAGE_THRESHOLD: N/A
+        BAD_PAGE_THRESHOLD_EXCEEDED: N/A
+        PARITY_SCHEMA: DISABLED
+        SINGLE_BIT_SCHEMA: DISABLED
+        DOUBLE_BIT_SCHEMA: DISABLED
+        POISON_SCHEMA: ENABLED
+        ECC_BLOCK_STATE:
+            UMC: ENABLED
+            SDMA: ENABLED
+            GFX: ENABLED
+            MMHUB: ENABLED
+            ATHUB: ENABLED
+            PCIE_BIF: ENABLED
+            HDP: ENABLED
+            XGMI_WAFL: ENABLED
+            DF: ENABLED
+            SMN: ENABLED
+            SEM: DISABLED
+            MP0: ENABLED
+            MP1: ENABLED
+            FUSE: DISABLED
+            MCA: ENABLED
+            VCN: ENABLED
+            JPEG: ENABLED
+            IH: ENABLED
+            MPIO: ENABLED
+    SOC_PSTATE: N/A
+    XGMI_PLPD: N/A
+    PROCESS_ISOLATION: Disabled
+    NUMA:
+        NODE: 1
+        AFFINITY: 1
+        CPU_AFFINITY:
+            CPU_LIST_0:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_1:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_2:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_3:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 192-255
+            CPU_LIST_4:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 256-319
+            CPU_LIST_5:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 320-383
+            CPU_LIST_6:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_7:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_8:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_9:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 576-639
+            CPU_LIST_10:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 640-703
+            CPU_LIST_11:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 704-767
+        SOCKET_AFFINITY:
+            CPU_LIST_0:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_1:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_2:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_3:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 192-255
+            CPU_LIST_4:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 256-319
+            CPU_LIST_5:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 320-383
+            CPU_LIST_6:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_7:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_8:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_9:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 576-639
+            CPU_LIST_10:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 640-703
+            CPU_LIST_11:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 704-767
+    VRAM:
+        TYPE: HBM3E
+        VENDOR: SAMSUNG
+        SIZE: 258032 MB
+        BIT_WIDTH: 8192
+        MAX_BANDWIDTH: 6810 GB/s
+    CACHE_INFO:
+        CACHE_0:
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 32 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 1
+            NUM_CACHE_INSTANCE: 256
+        CACHE_1:
+            CACHE_PROPERTIES: INST_CACHE, SIMD_CACHE
+            CACHE_SIZE: 64 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 2
+            NUM_CACHE_INSTANCE: 109
+        CACHE_2:
+            CACHE_PROPERTIES: INST_CACHE, SIMD_CACHE
+            CACHE_SIZE: 64 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 1
+            NUM_CACHE_INSTANCE: 38
+        CACHE_3:
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 16 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 2
+            NUM_CACHE_INSTANCE: 109
+        CACHE_4:
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 16 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 1
+            NUM_CACHE_INSTANCE: 38
+        CACHE_5:
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 4096 KB
+            CACHE_LEVEL: 2
+            MAX_NUM_CU_SHARED: 256
+            NUM_CACHE_INSTANCE: 1
+        CACHE_6:
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 229376 KB
+            CACHE_LEVEL: 3
+            MAX_NUM_CU_SHARED: 256
+            NUM_CACHE_INSTANCE: 1
+    CLOCK:
+        SYS:
+            CURRENT_LEVEL: 1
+            CURRENT_FREQUENCY: 145MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 500 MHz
+                LEVEL 1: 145 MHz
+                LEVEL 2: 2200 MHz
+        MEM:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 1900MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 1900 MHz
+        DF:
+            CURRENT_LEVEL: 1
+            CURRENT_FREQUENCY: 1500MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 1250 MHz
+                LEVEL 1: 1500 MHz
+        SOC:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 40MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 40 MHz
+                LEVEL 1: 1200 MHz
+        DCEF: N/A
+        VCLK0:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 59MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 59 MHz
+        VCLK1:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 59MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 59 MHz
+        DCLK0:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 48MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 48 MHz
+        DCLK1:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 48MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 48 MHz
+
+GPU: 5
+    ASIC:
+        MARKET_NAME: AMD Instinct MI350 OAM
+        VENDOR_ID: 0x1002
+        VENDOR_NAME: Advanced Micro Devices Inc. [AMD/ATI]
+        SUBVENDOR_ID: 0x1002
+        DEVICE_ID: 0x75a0
+        SUBSYSTEM_ID: 0x75a0
+        REV_ID: 0x00
+        ASIC_SERIAL: <masked>
+        OAM_ID: 4
+        NUM_COMPUTE_UNITS: 256
+        TARGET_GRAPHICS_VERSION: gfx950
+    BUS:
+        BDF: 0000:96:00.0
+        MAX_PCIE_WIDTH: 16
+        MAX_PCIE_SPEED: 32 GT/s
+        PCIE_LEVELS: N/A
+        PCIE_INTERFACE_VERSION: Gen 5
+        SLOT_TYPE: OAM
+    IFWI:
+        NAME: AMD MI350X
+        BUILD_DATE: 2025/10/23 15:17
+        PART_NUMBER: 113-M350-01-1K1-010C
+        VERSION: 00167318
+    LIMIT:
+        PPT0:
+            MAX_POWER_LIMIT: 1000 W
+            MIN_POWER_LIMIT: 0 W
+            SOCKET_POWER_LIMIT: 1000 W
+        PPT1:
+            MAX_POWER_LIMIT: N/A
+            MIN_POWER_LIMIT: N/A
+            SOCKET_POWER_LIMIT: N/A
+        SLOWDOWN_EDGE_TEMPERATURE: N/A
+        SLOWDOWN_HOTSPOT_TEMPERATURE: 100 °C
+        SLOWDOWN_VRAM_TEMPERATURE: 115 °C
+        SHUTDOWN_EDGE_TEMPERATURE: N/A
+        SHUTDOWN_HOTSPOT_TEMPERATURE: 110 °C
+        SHUTDOWN_VRAM_TEMPERATURE: 125 °C
+        PTL_STATE: N/A
+        PTL_FORMAT: N/A
+    DRIVER:
+        NAME: amdgpu
+        VERSION: 6.16.13
+    BOARD:
+        MODEL_NUMBER: 102-G36210-0C
+        PRODUCT_SERIAL: <masked>
+        FRU_ID: 113-AMDG362100C01-100-300000082
+        PRODUCT_NAME: AMD Instinct MI350 OAM
+        MANUFACTURER_NAME: AMD
+    RAS:
+        EEPROM_VERSION: 0x30000
+        BAD_PAGE_THRESHOLD: N/A
+        BAD_PAGE_THRESHOLD_EXCEEDED: N/A
+        PARITY_SCHEMA: DISABLED
+        SINGLE_BIT_SCHEMA: DISABLED
+        DOUBLE_BIT_SCHEMA: DISABLED
+        POISON_SCHEMA: ENABLED
+        ECC_BLOCK_STATE:
+            UMC: ENABLED
+            SDMA: ENABLED
+            GFX: ENABLED
+            MMHUB: ENABLED
+            ATHUB: ENABLED
+            PCIE_BIF: ENABLED
+            HDP: ENABLED
+            XGMI_WAFL: ENABLED
+            DF: ENABLED
+            SMN: ENABLED
+            SEM: DISABLED
+            MP0: ENABLED
+            MP1: ENABLED
+            FUSE: DISABLED
+            MCA: ENABLED
+            VCN: ENABLED
+            JPEG: ENABLED
+            IH: ENABLED
+            MPIO: ENABLED
+    SOC_PSTATE: N/A
+    XGMI_PLPD: N/A
+    PROCESS_ISOLATION: Disabled
+    NUMA:
+        NODE: 1
+        AFFINITY: 1
+        CPU_AFFINITY:
+            CPU_LIST_0:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_1:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_2:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_3:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 192-255
+            CPU_LIST_4:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 256-319
+            CPU_LIST_5:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 320-383
+            CPU_LIST_6:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_7:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_8:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_9:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 576-639
+            CPU_LIST_10:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 640-703
+            CPU_LIST_11:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 704-767
+        SOCKET_AFFINITY:
+            CPU_LIST_0:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_1:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_2:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_3:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 192-255
+            CPU_LIST_4:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 256-319
+            CPU_LIST_5:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 320-383
+            CPU_LIST_6:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_7:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_8:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_9:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 576-639
+            CPU_LIST_10:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 640-703
+            CPU_LIST_11:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 704-767
+    VRAM:
+        TYPE: HBM3E
+        VENDOR: SAMSUNG
+        SIZE: 258032 MB
+        BIT_WIDTH: 8192
+        MAX_BANDWIDTH: 6810 GB/s
+    CACHE_INFO:
+        CACHE_0:
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 32 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 1
+            NUM_CACHE_INSTANCE: 256
+        CACHE_1:
+            CACHE_PROPERTIES: INST_CACHE, SIMD_CACHE
+            CACHE_SIZE: 64 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 2
+            NUM_CACHE_INSTANCE: 110
+        CACHE_2:
+            CACHE_PROPERTIES: INST_CACHE, SIMD_CACHE
+            CACHE_SIZE: 64 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 1
+            NUM_CACHE_INSTANCE: 36
+        CACHE_3:
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 16 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 2
+            NUM_CACHE_INSTANCE: 110
+        CACHE_4:
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 16 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 1
+            NUM_CACHE_INSTANCE: 36
+        CACHE_5:
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 4096 KB
+            CACHE_LEVEL: 2
+            MAX_NUM_CU_SHARED: 256
+            NUM_CACHE_INSTANCE: 1
+        CACHE_6:
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 229376 KB
+            CACHE_LEVEL: 3
+            MAX_NUM_CU_SHARED: 256
+            NUM_CACHE_INSTANCE: 1
+    CLOCK:
+        SYS:
+            CURRENT_LEVEL: 1
+            CURRENT_FREQUENCY: 144MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 500 MHz
+                LEVEL 1: 144 MHz
+                LEVEL 2: 2200 MHz
+        MEM:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 1900MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 1900 MHz
+        DF:
+            CURRENT_LEVEL: 1
+            CURRENT_FREQUENCY: 1500MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 1250 MHz
+                LEVEL 1: 1500 MHz
+        SOC:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 40MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 40 MHz
+                LEVEL 1: 1200 MHz
+        DCEF: N/A
+        VCLK0:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 59MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 59 MHz
+        VCLK1:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 59MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 59 MHz
+        DCLK0:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 48MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 48 MHz
+        DCLK1:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 48MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 48 MHz
+
+GPU: 6
+    ASIC:
+        MARKET_NAME: AMD Instinct MI350 OAM
+        VENDOR_ID: 0x1002
+        VENDOR_NAME: Advanced Micro Devices Inc. [AMD/ATI]
+        SUBVENDOR_ID: 0x1002
+        DEVICE_ID: 0x75a0
+        SUBSYSTEM_ID: 0x75a0
+        REV_ID: 0x00
+        ASIC_SERIAL: <masked>
+        OAM_ID: 7
+        NUM_COMPUTE_UNITS: 256
+        TARGET_GRAPHICS_VERSION: gfx950
+    BUS:
+        BDF: 0000:e6:00.0
+        MAX_PCIE_WIDTH: 16
+        MAX_PCIE_SPEED: 32 GT/s
+        PCIE_LEVELS: N/A
+        PCIE_INTERFACE_VERSION: Gen 5
+        SLOT_TYPE: OAM
+    IFWI:
+        NAME: AMD MI350X
+        BUILD_DATE: 2025/10/23 15:17
+        PART_NUMBER: 113-M350-01-1K1-010C
+        VERSION: 00167318
+    LIMIT:
+        PPT0:
+            MAX_POWER_LIMIT: 1000 W
+            MIN_POWER_LIMIT: 0 W
+            SOCKET_POWER_LIMIT: 1000 W
+        PPT1:
+            MAX_POWER_LIMIT: N/A
+            MIN_POWER_LIMIT: N/A
+            SOCKET_POWER_LIMIT: N/A
+        SLOWDOWN_EDGE_TEMPERATURE: N/A
+        SLOWDOWN_HOTSPOT_TEMPERATURE: 100 °C
+        SLOWDOWN_VRAM_TEMPERATURE: 115 °C
+        SHUTDOWN_EDGE_TEMPERATURE: N/A
+        SHUTDOWN_HOTSPOT_TEMPERATURE: 110 °C
+        SHUTDOWN_VRAM_TEMPERATURE: 125 °C
+        PTL_STATE: N/A
+        PTL_FORMAT: N/A
+    DRIVER:
+        NAME: amdgpu
+        VERSION: 6.16.13
+    BOARD:
+        MODEL_NUMBER: 102-G36210-0C
+        PRODUCT_SERIAL: <masked>
+        FRU_ID: 113-AMDG362100C01-100-300000082
+        PRODUCT_NAME: AMD Instinct MI350 OAM
+        MANUFACTURER_NAME: AMD
+    RAS:
+        EEPROM_VERSION: 0x30000
+        BAD_PAGE_THRESHOLD: N/A
+        BAD_PAGE_THRESHOLD_EXCEEDED: N/A
+        PARITY_SCHEMA: DISABLED
+        SINGLE_BIT_SCHEMA: DISABLED
+        DOUBLE_BIT_SCHEMA: DISABLED
+        POISON_SCHEMA: ENABLED
+        ECC_BLOCK_STATE:
+            UMC: ENABLED
+            SDMA: ENABLED
+            GFX: ENABLED
+            MMHUB: ENABLED
+            ATHUB: ENABLED
+            PCIE_BIF: ENABLED
+            HDP: ENABLED
+            XGMI_WAFL: ENABLED
+            DF: ENABLED
+            SMN: ENABLED
+            SEM: DISABLED
+            MP0: ENABLED
+            MP1: ENABLED
+            FUSE: DISABLED
+            MCA: ENABLED
+            VCN: ENABLED
+            JPEG: ENABLED
+            IH: ENABLED
+            MPIO: ENABLED
+    SOC_PSTATE: N/A
+    XGMI_PLPD: N/A
+    PROCESS_ISOLATION: Disabled
+    NUMA:
+        NODE: 1
+        AFFINITY: 1
+        CPU_AFFINITY:
+            CPU_LIST_0:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_1:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_2:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_3:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 192-255
+            CPU_LIST_4:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 256-319
+            CPU_LIST_5:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 320-383
+            CPU_LIST_6:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_7:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_8:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_9:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 576-639
+            CPU_LIST_10:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 640-703
+            CPU_LIST_11:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 704-767
+        SOCKET_AFFINITY:
+            CPU_LIST_0:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_1:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_2:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_3:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 192-255
+            CPU_LIST_4:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 256-319
+            CPU_LIST_5:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 320-383
+            CPU_LIST_6:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_7:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_8:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_9:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 576-639
+            CPU_LIST_10:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 640-703
+            CPU_LIST_11:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 704-767
+    VRAM:
+        TYPE: HBM3E
+        VENDOR: SAMSUNG
+        SIZE: 258032 MB
+        BIT_WIDTH: 8192
+        MAX_BANDWIDTH: 6810 GB/s
+    CACHE_INFO:
+        CACHE_0:
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 32 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 1
+            NUM_CACHE_INSTANCE: 256
+        CACHE_1:
+            CACHE_PROPERTIES: INST_CACHE, SIMD_CACHE
+            CACHE_SIZE: 64 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 2
+            NUM_CACHE_INSTANCE: 112
+        CACHE_2:
+            CACHE_PROPERTIES: INST_CACHE, SIMD_CACHE
+            CACHE_SIZE: 64 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 1
+            NUM_CACHE_INSTANCE: 32
+        CACHE_3:
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 16 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 2
+            NUM_CACHE_INSTANCE: 112
+        CACHE_4:
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 16 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 1
+            NUM_CACHE_INSTANCE: 32
+        CACHE_5:
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 4096 KB
+            CACHE_LEVEL: 2
+            MAX_NUM_CU_SHARED: 256
+            NUM_CACHE_INSTANCE: 1
+        CACHE_6:
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 229376 KB
+            CACHE_LEVEL: 3
+            MAX_NUM_CU_SHARED: 256
+            NUM_CACHE_INSTANCE: 1
+    CLOCK:
+        SYS:
+            CURRENT_LEVEL: 1
+            CURRENT_FREQUENCY: 145MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 500 MHz
+                LEVEL 1: 145 MHz
+                LEVEL 2: 2200 MHz
+        MEM:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 1900MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 1900 MHz
+        DF:
+            CURRENT_LEVEL: 1
+            CURRENT_FREQUENCY: 1500MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 1250 MHz
+                LEVEL 1: 1500 MHz
+        SOC:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 40MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 40 MHz
+                LEVEL 1: 1200 MHz
+        DCEF: N/A
+        VCLK0:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 59MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 59 MHz
+        VCLK1:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 59MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 59 MHz
+        DCLK0:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 48MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 48 MHz
+        DCLK1:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 48MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 48 MHz
+
+GPU: 7
+    ASIC:
+        MARKET_NAME: AMD Instinct MI350 OAM
+        VENDOR_ID: 0x1002
+        VENDOR_NAME: Advanced Micro Devices Inc. [AMD/ATI]
+        SUBVENDOR_ID: 0x1002
+        DEVICE_ID: 0x75a0
+        SUBSYSTEM_ID: 0x75a0
+        REV_ID: 0x00
+        ASIC_SERIAL: <masked>
+        OAM_ID: 5
+        NUM_COMPUTE_UNITS: 256
+        TARGET_GRAPHICS_VERSION: gfx950
+    BUS:
+        BDF: 0000:f6:00.0
+        MAX_PCIE_WIDTH: 16
+        MAX_PCIE_SPEED: 32 GT/s
+        PCIE_LEVELS: N/A
+        PCIE_INTERFACE_VERSION: Gen 5
+        SLOT_TYPE: OAM
+    IFWI:
+        NAME: AMD MI350X
+        BUILD_DATE: 2025/10/23 15:17
+        PART_NUMBER: 113-M350-01-1K1-010C
+        VERSION: 00167318
+    LIMIT:
+        PPT0:
+            MAX_POWER_LIMIT: 1000 W
+            MIN_POWER_LIMIT: 0 W
+            SOCKET_POWER_LIMIT: 1000 W
+        PPT1:
+            MAX_POWER_LIMIT: N/A
+            MIN_POWER_LIMIT: N/A
+            SOCKET_POWER_LIMIT: N/A
+        SLOWDOWN_EDGE_TEMPERATURE: N/A
+        SLOWDOWN_HOTSPOT_TEMPERATURE: 100 °C
+        SLOWDOWN_VRAM_TEMPERATURE: 115 °C
+        SHUTDOWN_EDGE_TEMPERATURE: N/A
+        SHUTDOWN_HOTSPOT_TEMPERATURE: 110 °C
+        SHUTDOWN_VRAM_TEMPERATURE: 125 °C
+        PTL_STATE: N/A
+        PTL_FORMAT: N/A
+    DRIVER:
+        NAME: amdgpu
+        VERSION: 6.16.13
+    BOARD:
+        MODEL_NUMBER: 102-G36210-0C
+        PRODUCT_SERIAL: <masked>
+        FRU_ID: 113-AMDG362100C01-100-300000082
+        PRODUCT_NAME: AMD Instinct MI350 OAM
+        MANUFACTURER_NAME: AMD
+    RAS:
+        EEPROM_VERSION: 0x30000
+        BAD_PAGE_THRESHOLD: N/A
+        BAD_PAGE_THRESHOLD_EXCEEDED: N/A
+        PARITY_SCHEMA: DISABLED
+        SINGLE_BIT_SCHEMA: DISABLED
+        DOUBLE_BIT_SCHEMA: DISABLED
+        POISON_SCHEMA: ENABLED
+        ECC_BLOCK_STATE:
+            UMC: ENABLED
+            SDMA: ENABLED
+            GFX: ENABLED
+            MMHUB: ENABLED
+            ATHUB: ENABLED
+            PCIE_BIF: ENABLED
+            HDP: ENABLED
+            XGMI_WAFL: ENABLED
+            DF: ENABLED
+            SMN: ENABLED
+            SEM: DISABLED
+            MP0: ENABLED
+            MP1: ENABLED
+            FUSE: DISABLED
+            MCA: ENABLED
+            VCN: ENABLED
+            JPEG: ENABLED
+            IH: ENABLED
+            MPIO: ENABLED
+    SOC_PSTATE: N/A
+    XGMI_PLPD: N/A
+    PROCESS_ISOLATION: Disabled
+    NUMA:
+        NODE: 1
+        AFFINITY: 1
+        CPU_AFFINITY:
+            CPU_LIST_0:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_1:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_2:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_3:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 192-255
+            CPU_LIST_4:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 256-319
+            CPU_LIST_5:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 320-383
+            CPU_LIST_6:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_7:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_8:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_9:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 576-639
+            CPU_LIST_10:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 640-703
+            CPU_LIST_11:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 704-767
+        SOCKET_AFFINITY:
+            CPU_LIST_0:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_1:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_2:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_3:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 192-255
+            CPU_LIST_4:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 256-319
+            CPU_LIST_5:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 320-383
+            CPU_LIST_6:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_7:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_8:
+                BITMASK: 0000000000000000
+                CPU_CORES_AFFINITY: N/A
+            CPU_LIST_9:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 576-639
+            CPU_LIST_10:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 640-703
+            CPU_LIST_11:
+                BITMASK: FFFFFFFFFFFFFFFF
+                CPU_CORES_AFFINITY: 704-767
+    VRAM:
+        TYPE: HBM3E
+        VENDOR: SAMSUNG
+        SIZE: 258032 MB
+        BIT_WIDTH: 8192
+        MAX_BANDWIDTH: 6810 GB/s
+    CACHE_INFO:
+        CACHE_0:
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 32 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 1
+            NUM_CACHE_INSTANCE: 256
+        CACHE_1:
+            CACHE_PROPERTIES: INST_CACHE, SIMD_CACHE
+            CACHE_SIZE: 64 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 2
+            NUM_CACHE_INSTANCE: 112
+        CACHE_2:
+            CACHE_PROPERTIES: INST_CACHE, SIMD_CACHE
+            CACHE_SIZE: 64 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 1
+            NUM_CACHE_INSTANCE: 32
+        CACHE_3:
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 16 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 2
+            NUM_CACHE_INSTANCE: 112
+        CACHE_4:
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 16 KB
+            CACHE_LEVEL: 1
+            MAX_NUM_CU_SHARED: 1
+            NUM_CACHE_INSTANCE: 32
+        CACHE_5:
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 4096 KB
+            CACHE_LEVEL: 2
+            MAX_NUM_CU_SHARED: 256
+            NUM_CACHE_INSTANCE: 1
+        CACHE_6:
+            CACHE_PROPERTIES: DATA_CACHE, SIMD_CACHE
+            CACHE_SIZE: 229376 KB
+            CACHE_LEVEL: 3
+            MAX_NUM_CU_SHARED: 256
+            NUM_CACHE_INSTANCE: 1
+    CLOCK:
+        SYS:
+            CURRENT_LEVEL: 1
+            CURRENT_FREQUENCY: 2065MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 500 MHz
+                LEVEL 1: 2065 MHz
+                LEVEL 2: 2200 MHz
+        MEM:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 1900MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 1900 MHz
+        DF:
+            CURRENT_LEVEL: 1
+            CURRENT_FREQUENCY: 1500MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 1250 MHz
+                LEVEL 1: 1500 MHz
+        SOC:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 1200MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 1200 MHz
+        DCEF: N/A
+        VCLK0:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 59MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 59 MHz
+        VCLK1:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 59MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 59 MHz
+        DCLK0:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 48MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 48 MHz
+        DCLK1:
+            CURRENT_LEVEL: 0
+            CURRENT_FREQUENCY: 48MHz
+            FREQUENCY_LEVELS:
+                LEVEL 0: 48 MHz
+
+
